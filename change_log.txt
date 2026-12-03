@@ -1,0 +1,2 @@
+Thu Dec  3 21:25:10 KST 2026
+-r-x------ 1 rog_strix rog_strix 29 Dec  3 21:21 private.sh
